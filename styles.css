@@ -1,0 +1,36 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1,
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.header-gradient {
+    background: linear-gradient(135deg, #000000, #1f58bc);
+}
+
+.footer-gradient {
+    background: linear-gradient(135deg, #000000, #366bd0);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    transition: 0.3s ease;
+}
+
+#skillInput {
+    margin-right: 10px;
+}
+
+#dynamicSkills,
+#dynamicProjects,
+#educationDynamic,
+#experienceDynamic {
+    margin-top: 15px;
+}
+
+.editable {
+    cursor: pointer;
+}
